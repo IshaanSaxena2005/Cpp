@@ -1,0 +1,13 @@
+# Build outputs
+*.exe
+*.obj
+*.o
+*.out
+*.pdb
+
+# IDE / editor settings
+.vscode/
+.idea/
+
+# Temporary files
+tempCodeRunnerFile.cpp
