@@ -13,6 +13,7 @@ int main() {
         }
         else{
             cout<<"Array not possible";
+            return 0;
         }
     }
     int zeroes=0;
