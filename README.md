@@ -25,3 +25,19 @@ Cpp/
 - **Basics** — number theory, recursion, conversions, and core programming fundamentals
 - **Patterns** — triangles, pyramids, diamonds, and other pattern printing
 - **Sorting** — bubble sort, insertion sort, selection sort
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/IshaanSaxena2005/Cpp/tree/master/0011-container-with-most-water) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/IshaanSaxena2005/Cpp/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/IshaanSaxena2005/Cpp/tree/master/0011-container-with-most-water) |
+<!---LeetCode Topics End-->
