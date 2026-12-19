@@ -18,7 +18,7 @@ int main() {
         int left = i + 1;
         int right = n - 1;
         while(left < right) {
-            int sum = arr[i] + arr[left] + arr[right];
+            int sum = arr[i] + arr[left] + arr[right];  
             if(sum == 0) {
                 cout << "[" << arr[i] << ", "
                 << arr[left] << ", "
