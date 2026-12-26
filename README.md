@@ -2,7 +2,7 @@
 
 My C++ and DSA practice repository.
 
-This repository contains my C++ practice code and DSA (Data Structures & Algorithms) solutions, organized topic-wise by difficulty batches.
+This repository contains my C++ practice code and DSA (Data Structure & Algorithm) solutions, organized topic-wise by difficulty batches.
 
 ## Repository Structure
 
